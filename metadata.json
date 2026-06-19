@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Veterinária Cuidado Animal",
+  "description": "Clínica veterinária e pet shop com atendimento humanizado, banho e tosa, táxi dog e centro cirúrgico em Rio Grande da Serra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
